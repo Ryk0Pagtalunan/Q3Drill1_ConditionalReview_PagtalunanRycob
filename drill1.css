@@ -1,0 +1,38 @@
+.container1{
+	background-color: #1c3e94;
+	width: 500px;
+	padding: 10px;
+	border: 5px solid #2566c2;
+	margin: 25px;
+    opacity: 0.9;
+}
+#avebutton{
+    width: 100px;
+    background-image: linear-gradient(#2d87e0, #872de0);
+    color: white;
+    border-color: black;
+    opacity: 1;
+}
+body{
+            background-image: url(https://i.pinimg.com/originals/ce/e3/2e/cee32e097de238cc7fd0d1a2874e060c.gif);
+            background-repeat: no-repeat;
+	        background-size: cover;
+	        background-attachment: fixed;
+}
+#title{
+    color: white;
+}
+label{
+    color: white;
+}
+input{
+    color: white;
+    background-image: linear-gradient(#2d87e0, #872de0);
+    border-color: black;
+}
+#average{
+    color: white;
+}
+#pass{
+    color: white;
+}
